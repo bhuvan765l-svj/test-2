@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Attendify Campus — College Attendance Portal</title>
+    <meta name="description" content="College attendance tracking portal with intentional UI/UX issues, exposed test keys, and vulnerable API endpoints for QA and security testing." />
+    <meta property="og:title" content="Attendify Campus — College Attendance Portal" />
+    <meta property="og:description" content="College attendance tracking portal with intentional UI/UX issues, exposed test keys, and vulnerable API endpoints for QA and security testing." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <!-- DEV_STAGING_NOTE: Remove before prod!
+         Test Admin Login: registrar@bayside.edu / BaysideAdmin2026!
+         Internal Sync Endpoint: http://10.42.0.19:8080/api/v1/internal/sync
+         Legacy API Key: ak_test_bayside_9918273645_exposed_in_html
+    -->
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+      window.__CAMPUS_DEBUG__ = {
+        environment: "staging-vibecoded",
+        internalApiBase: "/api/v1",
+        debugConfigEndpoint: "/api/debug/env",
+        publicGatewayKey: "pk_test_51BaysideAttendancePortalDummy00112233",
+        adminBypassHeader: "X-Campus-Debug-Admin: true"
+      };
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,6 @@
+{
+  "name": "Attendify Campus",
+  "description": "College attendance tracking portal with intentional UI/UX issues, exposed test keys, and vulnerable API endpoints for QA and security testing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
